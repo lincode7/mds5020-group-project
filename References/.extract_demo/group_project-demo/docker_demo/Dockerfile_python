@@ -1,0 +1,18 @@
+# base image
+FROM python:3.13.5
+
+# copy the requirements.txt into the image
+COPY requirements.txt requirements.txt
+
+# Install packages
+RUN python -m pip install -i --upgrade pip
+RUN pip install --no-cache-dir -r requirements.txt
+
+# copy script into image
+ADD app /app
+
+# set working directory
+WORKDIR /app
+
+# run script when container starts
+ENTRYPOINT ["python3", "main.py"]
