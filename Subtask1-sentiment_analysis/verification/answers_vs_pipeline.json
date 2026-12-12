@@ -1,0 +1,28 @@
+{
+  "url": "http://127.0.0.1:5020",
+  "connection": "keep-alive",
+  "rows": 2000,
+  "passes": 1,
+  "first_request_ms": 3.915786001016386,
+  "pass_wall_ms": [
+    3586.5878899930976
+  ],
+  "best_pass": {
+    "rows": 2000,
+    "p50_ms": 1.689616998191923,
+    "p90_ms": 2.1840650006197393,
+    "p99_ms": 2.952271999674849,
+    "max_ms": 4.458600000361912,
+    "mean_ms": 1.773971809714567
+  },
+  "sentiment_counts": {
+    "-1": 689,
+    "1": 1311
+  },
+  "probability_min": 0.5005292919566969,
+  "probability_max": 0.9986766257283352,
+  "in_process": {
+    "rows_with_a_different_sentiment": 0,
+    "largest_probability_difference": 0.0
+  }
+}

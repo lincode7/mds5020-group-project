@@ -1,0 +1,3 @@
+# Text files stay LF on every platform. The scripts run under Git Bash and inside Linux
+# images, and Git for Windows would otherwise check them out with CRLF.
+* text=auto eol=lf

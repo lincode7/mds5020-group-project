@@ -1,0 +1,2 @@
+uncompressed, as docker images shows it: 797MB
+compressed, which is what docker image inspect reports as .Size here: 189745506 bytes

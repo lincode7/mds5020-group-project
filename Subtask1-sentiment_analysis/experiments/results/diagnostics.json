@@ -1,0 +1,762 @@
+{
+  "rows": 6466,
+  "conflicting_rows": 30,
+  "same_label_repeat_rows": 17,
+  "top_tokens": [
+    {
+      "configuration": "raw, word 1-gram, LinearSVC C=1",
+      "tokens": 14784,
+      "most_frequent": [
+        {
+          "token": "to",
+          "documents": 2090
+        },
+        {
+          "token": "in",
+          "documents": 1504
+        },
+        {
+          "token": "the",
+          "documents": 1270
+        },
+        {
+          "token": "of",
+          "documents": 1140
+        },
+        {
+          "token": "for",
+          "documents": 837
+        },
+        {
+          "token": "on",
+          "documents": 826
+        },
+        {
+          "token": "and",
+          "documents": 774
+        },
+        {
+          "token": "profit",
+          "documents": 668
+        },
+        {
+          "token": "from",
+          "documents": 562
+        },
+        {
+          "token": "net",
+          "documents": 513
+        },
+        {
+          "token": "as",
+          "documents": 406
+        },
+        {
+          "token": "sz",
+          "documents": 388
+        },
+        {
+          "token": "with",
+          "documents": 383
+        },
+        {
+          "token": "by",
+          "documents": 382
+        },
+        {
+          "token": "up",
+          "documents": 372
+        },
+        {
+          "token": "year",
+          "documents": 345
+        },
+        {
+          "token": "eur",
+          "documents": 330
+        },
+        {
+          "token": "sales",
+          "documents": 329
+        },
+        {
+          "token": "at",
+          "documents": 313
+        },
+        {
+          "token": "says",
+          "documents": 309
+        },
+        {
+          "token": "sh",
+          "documents": 300
+        },
+        {
+          "token": "its",
+          "documents": 292
+        },
+        {
+          "token": "said",
+          "documents": 279
+        },
+        {
+          "token": "company",
+          "documents": 270
+        },
+        {
+          "token": "will",
+          "documents": 250
+        }
+      ],
+      "pure_digit_tokens": 1202,
+      "tokens_with_chinese": 4329,
+      "longest_tokens": [
+        "收到广西壮族自治区人民政府办公厅关于印发支持百色市复工复产稳增长若干政策措施通知_新浪财经_新浪网",
+        "中银国际证券股份有限公司关于广州市时代控股集团有限公司涉及公司债券停牌的临时受托管理事务报告",
+        "股东杰昌有限于2021年12月28日至2022年6月26日期间减持公司股份约287万股",
+        "云南景谷林业股份有限公司关于延期回复上海证券交易所对公司重大资产重组草案问询函的公告",
+        "湖北华嵘控股股份有限公司关于延期回复上海证券交易所对公司业绩预告事项问询函的公告"
+      ],
+      "tokens_of_10_or_more_characters": 3050
+    },
+    {
+      "configuration": "clean, word 1-gram, LinearSVC C=1",
+      "tokens": 14783,
+      "most_frequent": [
+        {
+          "token": "to",
+          "documents": 2090
+        },
+        {
+          "token": "in",
+          "documents": 1504
+        },
+        {
+          "token": "the",
+          "documents": 1270
+        },
+        {
+          "token": "of",
+          "documents": 1140
+        },
+        {
+          "token": "for",
+          "documents": 837
+        },
+        {
+          "token": "on",
+          "documents": 826
+        },
+        {
+          "token": "and",
+          "documents": 774
+        },
+        {
+          "token": "profit",
+          "documents": 668
+        },
+        {
+          "token": "from",
+          "documents": 562
+        },
+        {
+          "token": "net",
+          "documents": 513
+        },
+        {
+          "token": "as",
+          "documents": 406
+        },
+        {
+          "token": "sz",
+          "documents": 388
+        },
+        {
+          "token": "with",
+          "documents": 383
+        },
+        {
+          "token": "by",
+          "documents": 382
+        },
+        {
+          "token": "up",
+          "documents": 372
+        },
+        {
+          "token": "year",
+          "documents": 345
+        },
+        {
+          "token": "eur",
+          "documents": 330
+        },
+        {
+          "token": "sales",
+          "documents": 329
+        },
+        {
+          "token": "at",
+          "documents": 313
+        },
+        {
+          "token": "says",
+          "documents": 309
+        },
+        {
+          "token": "sh",
+          "documents": 300
+        },
+        {
+          "token": "its",
+          "documents": 292
+        },
+        {
+          "token": "said",
+          "documents": 279
+        },
+        {
+          "token": "company",
+          "documents": 270
+        },
+        {
+          "token": "is",
+          "documents": 250
+        }
+      ],
+      "pure_digit_tokens": 1202,
+      "tokens_with_chinese": 4329,
+      "longest_tokens": [
+        "收到广西壮族自治区人民政府办公厅关于印发支持百色市复工复产稳增长若干政策措施通知_新浪财经_新浪网",
+        "中银国际证券股份有限公司关于广州市时代控股集团有限公司涉及公司债券停牌的临时受托管理事务报告",
+        "股东杰昌有限于2021年12月28日至2022年6月26日期间减持公司股份约287万股",
+        "云南景谷林业股份有限公司关于延期回复上海证券交易所对公司重大资产重组草案问询函的公告",
+        "湖北华嵘控股股份有限公司关于延期回复上海证券交易所对公司业绩预告事项问询函的公告"
+      ],
+      "tokens_of_10_or_more_characters": 3050
+    },
+    {
+      "configuration": "mask, word 1-2 gram, LinearSVC C=1",
+      "tokens": 52868,
+      "most_frequent": [
+        {
+          "token": "num",
+          "documents": 4045
+        },
+        {
+          "token": "to",
+          "documents": 2090
+        },
+        {
+          "token": "in",
+          "documents": 1504
+        },
+        {
+          "token": "the",
+          "documents": 1270
+        },
+        {
+          "token": "of",
+          "documents": 1140
+        },
+        {
+          "token": "for",
+          "documents": 837
+        },
+        {
+          "token": "on",
+          "documents": 826
+        },
+        {
+          "token": "and",
+          "documents": 774
+        },
+        {
+          "token": "profit",
+          "documents": 668
+        },
+        {
+          "token": "num num",
+          "documents": 586
+        },
+        {
+          "token": "from",
+          "documents": 562
+        },
+        {
+          "token": "net",
+          "documents": 513
+        },
+        {
+          "token": "eur",
+          "documents": 438
+        },
+        {
+          "token": "as",
+          "documents": 406
+        },
+        {
+          "token": "eur num",
+          "documents": 401
+        },
+        {
+          "token": "num sz",
+          "documents": 388
+        },
+        {
+          "token": "sz",
+          "documents": 388
+        },
+        {
+          "token": "in num",
+          "documents": 387
+        },
+        {
+          "token": "with",
+          "documents": 383
+        },
+        {
+          "token": "by",
+          "documents": 382
+        },
+        {
+          "token": "up",
+          "documents": 372
+        },
+        {
+          "token": "year",
+          "documents": 345
+        },
+        {
+          "token": "in the",
+          "documents": 335
+        },
+        {
+          "token": "net profit",
+          "documents": 332
+        },
+        {
+          "token": "sales",
+          "documents": 329
+        }
+      ],
+      "pure_digit_tokens": 0,
+      "tokens_with_chinese": 8172,
+      "longest_tokens": [
+        "五洲交通 收到广西壮族自治区人民政府办公厅关于印发支持百色市复工复产稳增长若干政策措施通知_新浪财经_新浪网",
+        "收到广西壮族自治区人民政府办公厅关于印发支持百色市复工复产稳增长若干政策措施通知_新浪财经_新浪网",
+        "中银国际证券股份有限公司关于广州市时代控股集团有限公司涉及公司债券停牌的临时受托管理事务报告",
+        "深圳市欣天科技股份有限公司关于公司通过高新技术企业重新认定的公告 欣天科技_新浪财经_新浪网",
+        "合肥合锻智能制造股份有限公司关于非公开发行股票结果暨股本变动公告 人民币_新浪财经_新浪网"
+      ],
+      "tokens_of_10_or_more_characters": 30952
+    },
+    {
+      "configuration": "clean, jieba + word 1-2 gram, relaxed pattern, LinearSVC C=1",
+      "tokens": 71319,
+      "most_frequent": [
+        {
+          "token": "to",
+          "documents": 2090
+        },
+        {
+          "token": "in",
+          "documents": 1504
+        },
+        {
+          "token": "the",
+          "documents": 1270
+        },
+        {
+          "token": "s",
+          "documents": 1235
+        },
+        {
+          "token": "of",
+          "documents": 1140
+        },
+        {
+          "token": "for",
+          "documents": 837
+        },
+        {
+          "token": "on",
+          "documents": 826
+        },
+        {
+          "token": "and",
+          "documents": 774
+        },
+        {
+          "token": "profit",
+          "documents": 668
+        },
+        {
+          "token": "a",
+          "documents": 638
+        },
+        {
+          "token": "from",
+          "documents": 562
+        },
+        {
+          "token": "1",
+          "documents": 520
+        },
+        {
+          "token": "net",
+          "documents": 513
+        },
+        {
+          "token": "as",
+          "documents": 406
+        },
+        {
+          "token": "2",
+          "documents": 406
+        },
+        {
+          "token": "sz",
+          "documents": 388
+        },
+        {
+          "token": "万股",
+          "documents": 383
+        },
+        {
+          "token": "with",
+          "documents": 383
+        },
+        {
+          "token": "by",
+          "documents": 382
+        },
+        {
+          "token": "5",
+          "documents": 378
+        },
+        {
+          "token": "up",
+          "documents": 372
+        },
+        {
+          "token": "3",
+          "documents": 358
+        },
+        {
+          "token": "year",
+          "documents": 345
+        },
+        {
+          "token": "in the",
+          "documents": 335
+        },
+        {
+          "token": "net profit",
+          "documents": 332
+        }
+      ],
+      "pure_digit_tokens": 1674,
+      "tokens_with_chinese": 17062,
+      "longest_tokens": [
+        "expertbroker recommendationsanalysts",
+        "expertbroker recommendationsubs",
+        "industrialisation manufacturing",
+        "pharmacokinetic characteristics",
+        "marketsmoneysupermarket slides"
+      ],
+      "tokens_of_10_or_more_characters": 27498
+    }
+  ],
+  "unseen_tokens": [
+    {
+      "configuration": "raw, word 1-gram, LinearSVC C=1",
+      "unseen_share_chinese": 0.6884827879303017,
+      "unseen_share_no_chinese": 0.08418344847861238,
+      "tokens_per_row_chinese": 3.997168742921857,
+      "tokens_per_row_no_chinese": 14.474468085106382
+    },
+    {
+      "configuration": "clean, jieba + word 1-2 gram, relaxed pattern, LinearSVC C=1",
+      "unseen_share_chinese": 0.3780536290144454,
+      "unseen_share_no_chinese": 0.29484514212982604,
+      "tokens_per_row_chinese": 25.636466591166478,
+      "tokens_per_row_no_chinese": 30.08936170212766
+    }
+  ],
+  "stemming_coverage": {
+    "no stemming": {
+      "unseen_share_chinese": 0.5287747524752475,
+      "unseen_share_no_chinese": 0.07962021764210657
+    },
+    "Porter stemming": {
+      "unseen_share_chinese": 0.5283106435643564,
+      "unseen_share_no_chinese": 0.05729475226840448
+    },
+    "dictionary frozen on the training fold": {
+      "unseen_share_chinese": 0.5284653465346535,
+      "unseen_share_no_chinese": 0.07612796607527049
+    }
+  },
+  "learning_curve": [
+    {
+      "configuration": "raw, word 1-gram, LinearSVC C=1",
+      "rows": [
+        1293,
+        2586,
+        3880,
+        5173
+      ],
+      "cv_score": [
+        0.6894158573027093,
+        0.7223988413816153,
+        0.7420182617303821,
+        0.7536976114481436
+      ],
+      "training_f1": [
+        0.9987628707218779,
+        0.9973707405012494,
+        0.9956166663758678,
+        0.9935797123643697
+      ]
+    },
+    {
+      "configuration": "drop_porter, jieba + word 1-2 gram + char_wb 2-5 gram, LinearSVC C=1, tf:binary",
+      "rows": [
+        1293,
+        2586,
+        3880,
+        5173
+      ],
+      "cv_score": [
+        0.7913704048385747,
+        0.8148667998476858,
+        0.834508518068054,
+        0.846353613513634
+      ],
+      "training_f1": [
+        0.999690565436639,
+        0.998994595359127,
+        0.9982982619404076,
+        0.997563961870268
+      ]
+    }
+  ],
+  "error_profiles": [
+    {
+      "configuration": "raw, word 1-gram, LinearSVC C=1",
+      "cv_score": 0.7536976114481436,
+      "f1_negative": 0.6158490566037735,
+      "f1_positive": 0.8295188121022664,
+      "negative_predicted_positive": 1067,
+      "positive_predicted_negative": 460,
+      "accuracy_by_length": {
+        "shortest quartile": {
+          "rows": 1605,
+          "accuracy": 0.643613707165109
+        },
+        "second quartile": {
+          "rows": 1538,
+          "accuracy": 0.7737321196358907
+        },
+        "third quartile": {
+          "rows": 1693,
+          "accuracy": 0.7820437093916125
+        },
+        "longest quartile": {
+          "rows": 1630,
+          "accuracy": 0.8539877300613496
+        }
+      },
+      "length_edges": [
+        42.0,
+        65.0,
+        83.0
+      ],
+      "accuracy_chinese": 0.6472253680634201,
+      "accuracy_no_chinese": 0.8076595744680851,
+      "accuracy_on_conflicting_texts": 0.2,
+      "accuracy_on_same_label_repeats": 0.8823529411764706,
+      "accuracy_on_the_rest": 0.7661629537311108,
+      "f1_negative_chinese": 0.34074074074074073,
+      "f1_positive_chinese": 0.7591805179744878,
+      "f1_negative_no_chinese": 0.7016501650165017,
+      "f1_positive_no_chinese": 0.8580847723704866,
+      "default_threshold": 0.7536976114481436,
+      "one_threshold": 0.7530511652403147,
+      "one_threshold_per_language": 0.7524389925012311
+    },
+    {
+      "configuration": "drop_porter, jieba + word 1-2 gram, relaxed pattern, LinearSVC C=1, balanced",
+      "cv_score": 0.845529111697358,
+      "f1_negative": 0.7767515206127507,
+      "f1_positive": 0.8833156717296597,
+      "negative_predicted_positive": 567,
+      "positive_predicted_negative": 424,
+      "accuracy_by_length": {
+        "shortest quartile": {
+          "rows": 1572,
+          "accuracy": 0.8854961832061069
+        },
+        "second quartile": {
+          "rows": 1637,
+          "accuracy": 0.8173488087965791
+        },
+        "third quartile": {
+          "rows": 1602,
+          "accuracy": 0.813358302122347
+        },
+        "longest quartile": {
+          "rows": 1655,
+          "accuracy": 0.8712990936555891
+        }
+      },
+      "length_edges": [
+        47.0,
+        60.0,
+        74.0
+      ],
+      "accuracy_chinese": 0.8963759909399773,
+      "accuracy_no_chinese": 0.8280851063829787,
+      "accuracy_on_conflicting_texts": 0.2,
+      "accuracy_on_same_label_repeats": 1.0,
+      "accuracy_on_the_rest": 0.8493534818507555,
+      "f1_negative_chinese": 0.8614685844057532,
+      "f1_positive_chinese": 0.9172320217096337,
+      "f1_negative_no_chinese": 0.7408595253367544,
+      "f1_positive_no_chinese": 0.8713785418656479,
+      "default_threshold": 0.845529111697358,
+      "one_threshold": 0.8438885230487372,
+      "one_threshold_per_language": 0.8439816701170331
+    },
+    {
+      "configuration": "drop_porter, jieba + char_wb 2-5 gram, LinearSVC C=0.3, balanced",
+      "cv_score": 0.8383043135901322,
+      "f1_negative": 0.7746509129967777,
+      "f1_positive": 0.8732632596351335,
+      "negative_predicted_positive": 488,
+      "positive_predicted_negative": 561,
+      "accuracy_by_length": {
+        "shortest quartile": {
+          "rows": 1572,
+          "accuracy": 0.8804071246819338
+        },
+        "second quartile": {
+          "rows": 1637,
+          "accuracy": 0.8118509468540013
+        },
+        "third quartile": {
+          "rows": 1602,
+          "accuracy": 0.8033707865168539
+        },
+        "longest quartile": {
+          "rows": 1655,
+          "accuracy": 0.8561933534743202
+        }
+      },
+      "length_edges": [
+        47.0,
+        60.0,
+        74.0
+      ],
+      "accuracy_chinese": 0.8912797281993206,
+      "accuracy_no_chinese": 0.8176595744680851,
+      "accuracy_on_conflicting_texts": 0.3333333333333333,
+      "accuracy_on_same_label_repeats": 1.0,
+      "accuracy_on_the_rest": 0.8396946564885496,
+      "f1_negative_chinese": 0.856071964017991,
+      "f1_positive_chinese": 0.9126478616924477,
+      "f1_negative_no_chinese": 0.74194519722975,
+      "f1_positive_no_chinese": 0.8590228656028952,
+      "default_threshold": 0.8383043135901322,
+      "one_threshold": 0.8365697613717652,
+      "one_threshold_per_language": 0.8378770142508365
+    },
+    {
+      "configuration": "drop_porter, jieba + word 1-2 gram + char_wb 2-5 gram, LinearSVC C=1, tf:binary",
+      "cv_score": 0.846353613513634,
+      "f1_negative": 0.7750515936711764,
+      "f1_positive": 0.8855442772138606,
+      "negative_predicted_positive": 601,
+      "positive_predicted_negative": 380,
+      "accuracy_by_length": {
+        "shortest quartile": {
+          "rows": 1572,
+          "accuracy": 0.8905852417302799
+        },
+        "second quartile": {
+          "rows": 1637,
+          "accuracy": 0.8252901649358583
+        },
+        "third quartile": {
+          "rows": 1602,
+          "accuracy": 0.8108614232209738
+        },
+        "longest quartile": {
+          "rows": 1655,
+          "accuracy": 0.8670694864048338
+        }
+      },
+      "length_edges": [
+        47.0,
+        60.0,
+        74.0
+      ],
+      "accuracy_chinese": 0.9060022650056625,
+      "accuracy_no_chinese": 0.8265957446808511,
+      "accuracy_on_conflicting_texts": 0.2,
+      "accuracy_on_same_label_repeats": 1.0,
+      "accuracy_on_the_rest": 0.8509113569091759,
+      "f1_negative_chinese": 0.8717156105100463,
+      "f1_positive_chinese": 0.9258266309204647,
+      "f1_negative_no_chinese": 0.7342680143462668,
+      "f1_positive_no_chinese": 0.8713090162640139,
+      "default_threshold": 0.846353613513634,
+      "one_threshold": 0.8447053185482304,
+      "one_threshold_per_language": 0.8462562923351846
+    },
+    {
+      "configuration": "drop, jieba + word 1-2 gram + char_wb 2-5 gram, SGDClassifier(log_loss) alpha=0.0001, balanced",
+      "cv_score": 0.8442016438988105,
+      "f1_negative": 0.7793859649122807,
+      "f1_positive": 0.8798375537505972,
+      "negative_predicted_positive": 514,
+      "positive_predicted_negative": 492,
+      "accuracy_by_length": {
+        "shortest quartile": {
+          "rows": 1524,
+          "accuracy": 0.889763779527559
+        },
+        "second quartile": {
+          "rows": 1578,
+          "accuracy": 0.8219264892268695
+        },
+        "third quartile": {
+          "rows": 1696,
+          "accuracy": 0.8024764150943396
+        },
+        "longest quartile": {
+          "rows": 1668,
+          "accuracy": 0.8669064748201439
+        }
+      },
+      "length_edges": [
+        48.0,
+        64.0,
+        81.0
+      ],
+      "accuracy_chinese": 0.8946772366930917,
+      "accuracy_no_chinese": 0.825531914893617,
+      "accuracy_on_conflicting_texts": 0.23333333333333334,
+      "accuracy_on_same_label_repeats": 1.0,
+      "accuracy_on_the_rest": 0.846860881757283,
+      "f1_negative_chinese": 0.8601503759398497,
+      "f1_positive_chinese": 0.9155313351498637,
+      "f1_negative_no_chinese": 0.7461300309597523,
+      "f1_positive_no_chinese": 0.86709886547812,
+      "default_threshold": 0.8442016438988105,
+      "one_threshold": 0.8419261008766907,
+      "one_threshold_per_language": 0.8432827424075103
+    }
+  ]
+}

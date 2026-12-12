@@ -1,0 +1,128 @@
+{
+  "cv_score": 0.8463558164093543,
+  "cv_score_definition": "the mean of the fold-level weighted F1-score from stratified 5-fold cross-validation on the training data",
+  "cv_score_std": 0.002841978270220567,
+  "folds": [
+    {
+      "fold": 0,
+      "seconds": 4.102129185004742,
+      "rows": 1294,
+      "f1_weighted": 0.8486421102749426,
+      "accuracy": 0.8493044822256569,
+      "f1_weighted_rows_with_chinese": 0.905303449548054,
+      "f1_weighted_rows_without_chinese": 0.8267246113148792,
+      "f1_negative": 0.7835738068812431,
+      "f1_positive": 0.8844101956135151
+    },
+    {
+      "fold": 1,
+      "seconds": 3.8021012179960962,
+      "rows": 1293,
+      "f1_weighted": 0.8463408450747586,
+      "accuracy": 0.848414539829853,
+      "f1_weighted_rows_with_chinese": 0.9372193500949038,
+      "f1_weighted_rows_without_chinese": 0.8118059765899641,
+      "f1_negative": 0.7741935483870968,
+      "f1_positive": 0.8859138533178114
+    },
+    {
+      "fold": 2,
+      "seconds": 3.7606356759933988,
+      "rows": 1293,
+      "f1_weighted": 0.8459919041563358,
+      "accuracy": 0.8476411446249034,
+      "f1_weighted_rows_with_chinese": 0.8785836545093222,
+      "f1_weighted_rows_without_chinese": 0.8342828583221854,
+      "f1_negative": 0.7753705815279361,
+      "f1_positive": 0.8847279110590989
+    },
+    {
+      "fold": 3,
+      "seconds": 3.789303295998252,
+      "rows": 1293,
+      "f1_weighted": 0.8413274763450528,
+      "accuracy": 0.8437741686001546,
+      "f1_weighted_rows_with_chinese": 0.9060754880775372,
+      "f1_weighted_rows_without_chinese": 0.8155650799301077,
+      "f1_negative": 0.765661252900232,
+      "f1_positive": 0.882830626450116
+    },
+    {
+      "fold": 4,
+      "seconds": 3.966932518000249,
+      "rows": 1293,
+      "f1_weighted": 0.8494767461956818,
+      "accuracy": 0.851508120649652,
+      "f1_weighted_rows_with_chinese": 0.8781567748097507,
+      "f1_weighted_rows_without_chinese": 0.838754148366843,
+      "f1_negative": 0.7788018433179723,
+      "f1_positive": 0.8882421420256111
+    }
+  ],
+  "configuration": {
+    "preprocessing": [
+      "clean",
+      "drop",
+      "porter",
+      "jieba"
+    ],
+    "word_features": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "token_pattern": "(?u)\\b\\w+\\b"
+    },
+    "char_features": {
+      "analyzer": "char_wb",
+      "ngram_range": [
+        2,
+        5
+      ],
+      "min_df": 2
+    },
+    "classifier": {
+      "type": "LinearSVC",
+      "C": 1,
+      "class_weight": null,
+      "random_state": 42
+    },
+    "calibration": {
+      "method": "sigmoid",
+      "ensemble": false,
+      "cv": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)"
+    },
+    "decision": "the class with the larger probability"
+  },
+  "training_data": {
+    "file": "input.xlsx",
+    "sha256": "8813fe36a59f89b4d77d5b627b0da9df1a037dc0273c613d326e3b49a1097924",
+    "rows": 6466,
+    "positive_rows": 4175,
+    "rows_with_chinese": 1766
+  },
+  "artifact": {
+    "file": "sentiment_pipeline.pkl",
+    "bytes": 2777456,
+    "sha256": "a7f7deae61074bfaa125fb8ffc113a256e00f8a099b979ad07bdc781900f036e"
+  },
+  "seconds": {
+    "load_data": 0.2506923420005478,
+    "cross_validation": 19.444009491999168,
+    "fit": 4.703557721994002
+  },
+  "versions": {
+    "python": "3.13.5",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "jieba": "0.42.1",
+    "nltk": "3.9.4",
+    "openpyxl": "3.1.5"
+  },
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+  "machine": "x86_64",
+  "run_at": "2026-12-12T12:19:48+00:00"
+}

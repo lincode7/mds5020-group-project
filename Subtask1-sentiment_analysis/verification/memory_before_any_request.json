@@ -1,0 +1,16 @@
+{
+  "limit_bytes": 943718400,
+  "current_bytes": 211963904,
+  "peak_bytes": 212533248,
+  "stat_bytes": {
+    "anon_bytes": 205168640,
+    "file_bytes": 0,
+    "kernel_bytes": 5529600,
+    "shmem_bytes": 0,
+    "slab_bytes": 4624376
+  },
+  "process": {
+    "vmhwm_bytes": 262647808,
+    "vmrss_bytes": 262647808
+  }
+}

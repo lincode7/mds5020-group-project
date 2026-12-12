@@ -1,0 +1,7 @@
+# Only what the image runs: the package, the tests, the Artifact, and the lock file.
+*
+!requirements.txt
+!sentiment/
+!tests/
+!artifacts/
+**/__pycache__/
